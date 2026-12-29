@@ -3,6 +3,8 @@
 
 ### LatentDark: Color and Texture-Based Latent Diffusion Model for Low-Light Image Enhancement
 
+![LatentDark](figs/LatentDark.png)
+
 ### Updates
 [**2025.10.16**] Updated code
 
@@ -14,7 +16,7 @@
 * python3
 * pytorch >= 1.13.0
 ```
-pip install -r requirement.txt
+pip install -r requirements.txt
 ```
 
 ## How to use our Code?
@@ -90,6 +92,10 @@ The main code for the diffusion model is also located in `codes/config/latent-lo
 
 We also provide the results and pre-trained model. 
 [BaiduYun](https://pan.baidu.com/s/1mYINByi8TSN2aMTne8JKJg#list) password:hrz1
+
+### Some Results
+
+![LatentDark results](figs/all.png)
 
 ## Acknowledgement
 Our code is adapted from the original [IR-SDE and Refusion](https://github.com/Algolzw/image-restoration-sde) repository. We thank the authors for sharing their code.
